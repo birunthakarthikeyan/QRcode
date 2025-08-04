@@ -11,7 +11,7 @@ const App =()=>{
         <Router>
         <Routes>
          
-         <Route path='/QRCodeCard' element={<QRCodeCard/>}/>     
+         <Route path='/' element={<QRCodeCard/>}/>     
         </Routes>
        </Router>
     </div>
