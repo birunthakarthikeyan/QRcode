@@ -1,0 +1,30 @@
+.qr-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #d5e1ef;
+}
+
+.qr-card {
+  width: 320px;
+  border-radius: 16px;
+  text-align: center;
+  padding: 16px;
+  background-color: white;
+}
+
+.qr-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.qr-title {
+  font-weight: bold;
+  margin-top: 16px;
+}
+
+.qr-subtitle {
+  color: #6b7280;
+  margin-top: 8px;
+}
